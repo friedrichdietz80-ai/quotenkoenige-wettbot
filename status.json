@@ -10,6 +10,6 @@
  },
  "faellig": 1,
  "fehler": [
-  "Charlotte Hornets vs Brooklyn Nets: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChW8knnFYA4eW39GKWcYp'}"
+  "Charlotte Hornets vs Brooklyn Nets: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChW8nWP5tJVnisSzxR6mu'}"
  ]
 }
