@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-11-29T20:29+00:00",
+ "letzter_lauf": "2026-11-29T20:34+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,13 +8,12 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 6,
+ "faellig": 5,
  "fehler": [
-  "Cleveland Cavaliers vs Miami Heat: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPvokjxU5VkHgkJCtd'}",
-  "San Antonio Spurs vs Boston Celtics: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPvpkx42zs2fc8BG5g'}",
-  "Memphis Grizzlies vs Los Angeles Lakers: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPvqk4ADmqipuVAB28'}",
-  "Arizona Cardinals vs Washington Commanders: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPwjpNLJwLt6ona4am'}",
-  "Los Angeles Chargers vs New England Patriots: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPwrmAtDq3KyrURYhF'}",
-  "San Francisco 49ers vs Seattle Seahawks: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrPxLnNEbpCmD9t1CfQ'}"
+  "San Antonio Spurs vs Boston Celtics: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrnRFuBtG9EotjouXWM'}",
+  "Memphis Grizzlies vs Los Angeles Lakers: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrnRFuR7Priu6jd4ALg'}",
+  "Los Angeles Chargers vs New England Patriots: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrnRFeJb4mSQqWtiLU3'}",
+  "San Francisco 49ers vs Seattle Seahawks: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrnSFB6KpSWzNzBjmwy'}",
+  "Arizona Cardinals vs Washington Commanders: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXrnSLdxjh2hf2DV1fih'}"
  ]
 }
