@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Celta Vigo vs Villarreal: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXYGbKxHBAcdLYtaX3hD'}",
-  "AS Roma vs Monza: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXYGbLShkzTTdXfdkTfS'}"
+  "AS Roma vs Monza: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXYJK3UNoEGUwubRX3Ky'}",
+  "Celta Vigo vs Villarreal: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXYJKRnC2XMs2yV3q5M9'}"
  ]
 }
