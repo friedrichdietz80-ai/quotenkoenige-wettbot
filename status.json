@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-11-29T12:56+00:00",
+ "letzter_lauf": "2026-11-29T13:01+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,8 +8,9 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 1,
+ "faellig": 2,
  "fehler": [
-  "Valencia vs Osasuna: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXFr3L5EB9uXGuQokCaT'}"
+  "AJ Auxerre vs Marseille: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXGEWTq5VV1Tq8EZTMGm'}",
+  "Sassuolo vs Napoli: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXGEWUpoQSWFTRFrz5j3'}"
  ]
 }
