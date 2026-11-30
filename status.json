@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-11-30T23:27+00:00",
+ "letzter_lauf": "2026-11-30T23:39+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,9 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 2,
+ "faellig": 4,
  "fehler": [
-  "Detroit Pistons vs Denver Nuggets: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZyijTjPCpEt8XX4b3wz'}",
-  "Charlotte Hornets vs Washington Wizards: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZyiirXEm3ZcsfvEmbxg'}"
+  "Charlotte Hornets vs Washington Wizards: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZzekD9PduygYuo6f4GK'}",
+  "Brooklyn Nets vs Oklahoma City Thunder: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZzekFsaUAQR8WgADM1L'}",
+  "Detroit Pistons vs Denver Nuggets: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZzekSnTa8WhqibXCtyR'}",
+  "Houston Rockets vs Los Angeles Lakers: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChZzemkewAq9YsQq7QZuZ'}"
  ]
 }
