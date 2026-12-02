@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-02T18:28+00:00",
+ "letzter_lauf": "2026-12-02T18:33+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,6 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 0,
- "fehler": []
+ "faellig": 4,
+ "fehler": [
+  "Hull City vs Nottingham Forest: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdNvf47AJDWgsrAnzqLS'}",
+  "Chelsea vs Crystal Palace: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdNvf2rVNJFg1C5R1j1g'}",
+  "Liverpool vs Sunderland: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdNvf2N8c9TFCjhPHvVQ'}",
+  "Manchester City vs Leeds United: BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdNvgB5K9WyzmXjcWqM5'}"
+ ]
 }
