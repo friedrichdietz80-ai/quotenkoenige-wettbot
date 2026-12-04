@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-04T19:14+00:00",
+ "letzter_lauf": "2026-12-04T19:19+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,9 +10,9 @@
  },
  "faellig": 4,
  "fehler": [
-  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhDfKb7w8p8EsDqgks57, path: /v1/messages, type: invalid_request_error)",
-  "Toulouse vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhDfKXthziZWwqMDPibK, path: /v1/messages, type: invalid_request_error)",
-  "Bologna vs AS Roma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhDfKdbvBGfwMWtztWfM, path: /v1/messages, type: invalid_request_error)",
-  "Alavés vs Espanyol: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhDfLno4fv4izownZ1MJ, path: /v1/messages, type: invalid_request_error)"
+  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhE3rx8Gx6H3WJtsPjYx, path: /v1/messages, type: invalid_request_error)",
+  "Toulouse vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhE3sHyEXcGQgH3Y1did, path: /v1/messages, type: invalid_request_error)",
+  "Bologna vs AS Roma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhE3s7of8CWgyLxq48SG, path: /v1/messages, type: invalid_request_error)",
+  "Alavés vs Espanyol: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhE3tMTn66pKD52sD58U, path: /v1/messages, type: invalid_request_error)"
  ]
 }
