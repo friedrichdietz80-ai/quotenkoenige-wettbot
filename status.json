@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-04T18:58+00:00",
+ "letzter_lauf": "2026-12-04T19:03+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,10 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 3,
+ "faellig": 4,
  "fehler": [
-  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCViXN5FkHiM4UDXT6p, path: /v1/messages, type: invalid_request_error)",
-  "Toulouse vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCVieYe9TLarVuqMF5M, path: /v1/messages, type: invalid_request_error)",
-  "Bologna vs AS Roma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCViwA9yGrrm5pVwXHY, path: /v1/messages, type: invalid_request_error)"
+  "Toulouse vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCtEVn1B1BoJQ86LPUv, path: /v1/messages, type: invalid_request_error)",
+  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCtEUnWhifChZdMUuNV, path: /v1/messages, type: invalid_request_error)",
+  "Bologna vs AS Roma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCtEVHSSjj9NX2tSDuV, path: /v1/messages, type: invalid_request_error)",
+  "Alavés vs Espanyol: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhCtFtsSGr6gAnwARdkq, path: /v1/messages, type: invalid_request_error)"
  ]
 }
