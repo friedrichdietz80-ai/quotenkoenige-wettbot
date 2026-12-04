@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-04T18:43+00:00",
+ "letzter_lauf": "2026-12-04T18:48+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,8 +8,10 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 1,
+ "faellig": 3,
  "fehler": [
-  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhBL1CZMTu4Lgk1Ukw5x, path: /v1/messages, type: invalid_request_error)"
+  "Bologna vs AS Roma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhBidnrGTAso3AvWeJH3, path: /v1/messages, type: invalid_request_error)",
+  "Bayern Munich vs SC Paderborn 07: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhBidpLCcYR7yQ1cbkMb, path: /v1/messages, type: invalid_request_error)",
+  "Toulouse vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhBie2yvQCPNGaH4Zdiz, path: /v1/messages, type: invalid_request_error)"
  ]
 }
