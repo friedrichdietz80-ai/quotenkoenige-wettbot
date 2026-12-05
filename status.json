@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T13:22+00:00",
+ "letzter_lauf": "2026-12-05T13:27+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,6 +10,6 @@
  },
  "faellig": 1,
  "fehler": [
-  "Monza vs Como: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiefzBkUEyh9bTKxmMYu, path: /v1/messages, type: invalid_request_error)"
+  "Monza vs Como: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chif4ZkxeQRWTMg65v1LY, path: /v1/messages, type: invalid_request_error)"
  ]
 }
