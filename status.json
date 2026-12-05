@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T15:53+00:00",
+ "letzter_lauf": "2026-12-05T15:58+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,8 +8,9 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 1,
+ "faellig": 2,
  "fehler": [
-  "Lille vs AJ Auxerre: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChirAVxTRmP5dtyD9m6D2, path: /v1/messages, type: invalid_request_error)"
+  "Manchester United vs Coventry City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChirZBRsmy1LyxdXY6uTU, path: /v1/messages, type: invalid_request_error)",
+  "Lille vs AJ Auxerre: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChirZBS81FnSDDg26aGbp, path: /v1/messages, type: invalid_request_error)"
  ]
 }
