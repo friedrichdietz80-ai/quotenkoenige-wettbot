@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T12:06+00:00",
+ "letzter_lauf": "2026-12-05T12:11+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Chelsea vs Liverpool: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiYqTrwgoTSLDS8m7cMb, path: /v1/messages, type: invalid_request_error)",
-  "Racing Santander vs Deportivo: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiYqTxQ61ku7X14qFMfv, path: /v1/messages, type: invalid_request_error)"
+  "Chelsea vs Liverpool: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiZDwftDLiwva6PE7x3g, path: /v1/messages, type: invalid_request_error)",
+  "Racing Santander vs Deportivo: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiZDx6BQUh9rjWSnRByF, path: /v1/messages, type: invalid_request_error)"
  ]
 }
