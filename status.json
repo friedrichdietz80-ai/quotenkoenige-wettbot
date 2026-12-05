@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T17:20+00:00",
+ "letzter_lauf": "2026-12-05T17:25+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,8 +10,8 @@
  },
  "faellig": 3,
  "fehler": [
-  "Nottingham Forest vs Brighton & Hove Albion: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChixoGJf1ycoSsPvHUpzn, path: /v1/messages, type: invalid_request_error)",
-  "Eintracht Frankfurt vs Werder Bremen: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChixoGeF728ijogsQPJoq, path: /v1/messages, type: invalid_request_error)",
-  "Villarreal vs Real Sociedad: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChixoGhiPbkNvehXcnZUz, path: /v1/messages, type: invalid_request_error)"
+  "Nottingham Forest vs Brighton & Hove Albion: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiyBnNmwZb4Z6MGc7hxb, path: /v1/messages, type: invalid_request_error)",
+  "Villarreal vs Real Sociedad: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiyBnqZLKLSQXybs2U52, path: /v1/messages, type: invalid_request_error)",
+  "Eintracht Frankfurt vs Werder Bremen: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChiyBnZBhPjEAM2B3fNB4, path: /v1/messages, type: invalid_request_error)"
  ]
 }
