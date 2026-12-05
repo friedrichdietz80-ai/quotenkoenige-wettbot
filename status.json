@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T01:34+00:00",
+ "letzter_lauf": "2026-12-05T02:17+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,6 +10,6 @@
  },
  "faellig": 1,
  "fehler": [
-  "Dallas Mavericks vs San Antonio Spurs: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhidsAyn5bBzepsp3fe9, path: /v1/messages, type: invalid_request_error)"
+  "Dallas Mavericks vs San Antonio Spurs: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chhmv2kjMNDba9dsNzDns, path: /v1/messages, type: invalid_request_error)"
  ]
 }
