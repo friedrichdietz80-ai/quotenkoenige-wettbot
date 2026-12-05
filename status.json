@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T16:49+00:00",
+ "letzter_lauf": "2026-12-05T16:54+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,9 +10,9 @@
  },
  "faellig": 4,
  "fehler": [
-  "Frosinone vs Internazionale: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivUG6jvuqLEsjVAUqy5, path: /v1/messages, type: invalid_request_error)",
-  "Eintracht Frankfurt vs Werder Bremen: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivUGWYR4ThhhzMESi3j, path: /v1/messages, type: invalid_request_error)",
-  "Nottingham Forest vs Brighton & Hove Albion: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivUGUZgw5DsaEVF3RuL, path: /v1/messages, type: invalid_request_error)",
-  "Villarreal vs Real Sociedad: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivUHECyCeYXGws9sJHi, path: /v1/messages, type: invalid_request_error)"
+  "Frosinone vs Internazionale: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivrmySxhVQK7waBX5ns, path: /v1/messages, type: invalid_request_error)",
+  "Eintracht Frankfurt vs Werder Bremen: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivrnCqjGXnLrGcvqyJu, path: /v1/messages, type: invalid_request_error)",
+  "Nottingham Forest vs Brighton & Hove Albion: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChivrnYgGAZXvuZZ6p848, path: /v1/messages, type: invalid_request_error)",
+  "Villarreal vs Real Sociedad: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chivro4C6ukRZKz1Ech1J, path: /v1/messages, type: invalid_request_error)"
  ]
 }
