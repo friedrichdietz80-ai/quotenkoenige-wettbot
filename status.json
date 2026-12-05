@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-05T14:20+00:00",
+ "letzter_lauf": "2026-12-05T14:25+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,15 +10,15 @@
  },
  "faellig": 10,
  "fehler": [
-  "1. FC Union Berlin vs Hamburg SV: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6SYeJZcfczZpQyeV3, path: /v1/messages, type: invalid_request_error)",
-  "Bayer Leverkusen vs Borussia Mönchengladbach: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6SZ9CyAWuWh4Wss4k, path: /v1/messages, type: invalid_request_error)",
-  "FC Augsburg vs FC Cologne: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6SeMM6RUzfBmTa6cV, path: /v1/messages, type: invalid_request_error)",
-  "RB Leipzig vs Mainz: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6TDpuRJezX4W6THhU, path: /v1/messages, type: invalid_request_error)",
-  "SC Freiburg vs TSG Hoffenheim: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6TGZGKvzELff9GbWb, path: /v1/messages, type: invalid_request_error)",
-  "AFC Bournemouth vs Hull City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6TUTJ2RVLNP5gQ3kz, path: /v1/messages, type: invalid_request_error)",
-  "Aston Villa vs Crystal Palace: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6Ts2CWwhPpYiRV4Bc, path: /v1/messages, type: invalid_request_error)",
-  "Leeds United vs Ipswich Town: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6TxE7BysdjvFVR4nx, path: /v1/messages, type: invalid_request_error)",
-  "Manchester United vs Coventry City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6UBNm4koGKPnotJDt, path: /v1/messages, type: invalid_request_error)",
-  "Rayo Vallecano vs Levante: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chij6UWiFF53NPxGJitc1, path: /v1/messages, type: invalid_request_error)"
+  "FC Augsburg vs FC Cologne: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUypCMAwZFC6VJRUt4, path: /v1/messages, type: invalid_request_error)",
+  "1. FC Union Berlin vs Hamburg SV: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUypCiKvtVFB49WTjx, path: /v1/messages, type: invalid_request_error)",
+  "Bayer Leverkusen vs Borussia Mönchengladbach: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUyrRk6k14RLFeyfwe, path: /v1/messages, type: invalid_request_error)",
+  "RB Leipzig vs Mainz: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUzUtP5AmDTdXydMio, path: /v1/messages, type: invalid_request_error)",
+  "SC Freiburg vs TSG Hoffenheim: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUzXry77NFsN9J8XJW, path: /v1/messages, type: invalid_request_error)",
+  "AFC Bournemouth vs Hull City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijUzZLsRZN7Djqf158k, path: /v1/messages, type: invalid_request_error)",
+  "Leeds United vs Ipswich Town: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijV12cwhkBgPiSarZzF, path: /v1/messages, type: invalid_request_error)",
+  "Manchester United vs Coventry City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijV15rFCLKWtRveJyiY, path: /v1/messages, type: invalid_request_error)",
+  "Aston Villa vs Crystal Palace: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijV18pwjgQs1G94Q6wV, path: /v1/messages, type: invalid_request_error)",
+  "Rayo Vallecano vs Levante: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChijV1Z85NcjvZ6qmKe3i, path: /v1/messages, type: invalid_request_error)"
  ]
 }
