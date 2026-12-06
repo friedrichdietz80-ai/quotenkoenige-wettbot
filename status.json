@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T15:45+00:00",
+ "letzter_lauf": "2026-12-06T15:50+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,8 +10,8 @@
  },
  "faellig": 3,
  "fehler": [
-  "Tottenham Hotspur vs Arsenal: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjM8WroVxidgS6xYHMe, path: /v1/messages, type: invalid_request_error)",
-  "SV Elversberg vs VfB Stuttgart: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjM8Vd8kjoAGfxRCXCZ, path: /v1/messages, type: invalid_request_error)",
-  "Stade Rennais vs Brest: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjM8WrnHuoHfKzhwx8e, path: /v1/messages, type: invalid_request_error)"
+  "SV Elversberg vs VfB Stuttgart: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjjdHqxa1z5wpaUTZZ7, path: /v1/messages, type: invalid_request_error)",
+  "Stade Rennais vs Brest: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjjdJbJVtCCT6Ws6jzs, path: /v1/messages, type: invalid_request_error)",
+  "Tottenham Hotspur vs Arsenal: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkjjdQ3kWX959mHdWRJM, path: /v1/messages, type: invalid_request_error)"
  ]
 }
