@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T20:47+00:00",
+ "letzter_lauf": "2026-12-06T20:52+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,9 +10,9 @@
  },
  "faellig": 4,
  "fehler": [
-  "Denver Broncos vs Miami Dolphins: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8QkcmkqCvNjAKZZGsk, path: /v1/messages, type: invalid_request_error)",
-  "Arizona Cardinals vs Philadelphia Eagles: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8Qkxs12Mu4CftEDfwM, path: /v1/messages, type: invalid_request_error)",
-  "Minnesota Vikings vs Carolina Panthers: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8Qku9FtbwKfRtVjfww, path: /v1/messages, type: invalid_request_error)",
-  "New England Patriots vs Buffalo Bills: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8QmyszJDkQi4nK3keH, path: /v1/messages, type: invalid_request_error)"
+  "Denver Broncos vs Miami Dolphins: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8oHp7eHr3YCRrLjZhg, path: /v1/messages, type: invalid_request_error)",
+  "Arizona Cardinals vs Philadelphia Eagles: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8oHu58C5PcC3wLaQvo, path: /v1/messages, type: invalid_request_error)",
+  "Minnesota Vikings vs Carolina Panthers: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8oHu5CNE3FdRpsdhPw, path: /v1/messages, type: invalid_request_error)",
+  "New England Patriots vs Buffalo Bills: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm8oJu6SyeX8eMii33s3, path: /v1/messages, type: invalid_request_error)"
  ]
 }
