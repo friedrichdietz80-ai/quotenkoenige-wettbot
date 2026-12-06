@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T22:03+00:00",
+ "letzter_lauf": "2026-12-06T22:09+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Cleveland Cavaliers vs Orlando Magic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmEEKz7K5W7vDnXaJNtk, path: /v1/messages, type: invalid_request_error)",
-  "New York Knicks vs Washington Wizards: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmEELBGo2GVZnnGV7QQv, path: /v1/messages, type: invalid_request_error)"
+  "Cleveland Cavaliers vs Orlando Magic: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmEcrBRZPkWPnQMraA5D, path: /v1/messages, type: invalid_request_error)",
+  "New York Knicks vs Washington Wizards: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChmEcr7Cr91vz5679Qkoz, path: /v1/messages, type: invalid_request_error)"
  ]
 }
