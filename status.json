@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T20:00+00:00",
+ "letzter_lauf": "2026-12-06T20:05+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,8 +10,8 @@
  },
  "faellig": 3,
  "fehler": [
-  "Houston Rockets vs Phoenix Suns: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm4qssKSuwqYhEi1YTBF, path: /v1/messages, type: invalid_request_error)",
-  "Denver Broncos vs Miami Dolphins: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm4qsqaoCp6Eoz92JXty, path: /v1/messages, type: invalid_request_error)",
-  "Arizona Cardinals vs Philadelphia Eagles: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm4qt8wphC57WRXJSqXp, path: /v1/messages, type: invalid_request_error)"
+  "Denver Broncos vs Miami Dolphins: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm5EPacNkQt9i1pRYa6e, path: /v1/messages, type: invalid_request_error)",
+  "Houston Rockets vs Phoenix Suns: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm5EPZsBqvKofd2oyduv, path: /v1/messages, type: invalid_request_error)",
+  "Arizona Cardinals vs Philadelphia Eagles: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm5EPd6GfEcQCZD2bshp, path: /v1/messages, type: invalid_request_error)"
  ]
 }
