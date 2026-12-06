@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T12:58+00:00",
+ "letzter_lauf": "2026-12-06T13:03+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,8 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 1,
+ "faellig": 4,
  "fehler": [
-  "Osasuna vs Elche: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkWePaCCkDTZ9omcD41h, path: /v1/messages, type: invalid_request_error)"
+  "Newcastle United vs Sunderland: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkX2wq2Z7hYmSJe7bz22, path: /v1/messages, type: invalid_request_error)",
+  "Lazio vs Atalanta: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkX2wno4MAFt6uhUmucR, path: /v1/messages, type: invalid_request_error)",
+  "Everton vs Fulham: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkX2xCMGgeqnR26CEeCu, path: /v1/messages, type: invalid_request_error)",
+  "Troyes vs Lyon: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChkX2y8AQmJEa4kSmGfek, path: /v1/messages, type: invalid_request_error)"
  ]
 }
