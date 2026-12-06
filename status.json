@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-06T19:25+00:00",
+ "letzter_lauf": "2026-12-06T19:30+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,10 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 3,
+ "faellig": 4,
  "fehler": [
-  "Marseille vs Nice: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm27smDUE2rTQxpa1veS, path: /v1/messages, type: invalid_request_error)",
-  "AC Milan vs Parma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm27stAWHkwmC16cBPZS, path: /v1/messages, type: invalid_request_error)",
-  "Atlético Madrid vs Real Betis: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm27sqBW3a952wpf2rBe, path: /v1/messages, type: invalid_request_error)"
+  "Atlético Madrid vs Real Betis: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm2WQ3EnLuVbbWf7DBEd, path: /v1/messages, type: invalid_request_error)",
+  "Marseille vs Nice: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm2WQ1zqQdKoC1nt6g8h, path: /v1/messages, type: invalid_request_error)",
+  "AC Milan vs Parma: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm2WQ6DZN6DSeQ2AcsLo, path: /v1/messages, type: invalid_request_error)",
+  "Houston Rockets vs Phoenix Suns: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chm2WRAx9rY2q8PKAaN6c, path: /v1/messages, type: invalid_request_error)"
  ]
 }
