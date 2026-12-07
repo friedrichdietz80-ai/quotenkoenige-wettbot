@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-07T19:04+00:00",
+ "letzter_lauf": "2026-12-07T19:09+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Sevilla vs Málaga: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChntLgQnDJtafsfvjrqQ1, path: /v1/messages, type: invalid_request_error)",
-  "Fiorentina vs Cagliari: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChntLgjP5tii6Vq2NZR8y, path: /v1/messages, type: invalid_request_error)"
+  "Sevilla vs Málaga: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChntjCAoSG2SKNtECWGYp, path: /v1/messages, type: invalid_request_error)",
+  "Fiorentina vs Cagliari: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChntjC8KdCZfCELqkwdoC, path: /v1/messages, type: invalid_request_error)"
  ]
 }
