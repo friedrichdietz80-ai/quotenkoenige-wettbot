@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-08T01:03+00:00",
+ "letzter_lauf": "2026-12-08T01:08+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,6 +10,6 @@
  },
  "faellig": 1,
  "fehler": [
-  "Seattle Seahawks vs Dallas Cowboys: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoMjUXCdM2heM9x1GHuN, path: /v1/messages, type: invalid_request_error)"
+  "Seattle Seahawks vs Dallas Cowboys: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChoN7zmyqzKdAN3427eW6, path: /v1/messages, type: invalid_request_error)"
  ]
 }
