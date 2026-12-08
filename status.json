@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-08T16:56+00:00",
+ "letzter_lauf": "2026-12-08T17:01+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Viking FK vs Feyenoord Rotterdam: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChpcPB1wDesLpXbdJvEju, path: /v1/messages, type: invalid_request_error)",
-  "Villarreal vs Sabah FK: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChpcPBRF8WjYyfCixPGKo, path: /v1/messages, type: invalid_request_error)"
+  "Viking FK vs Feyenoord Rotterdam: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChpcmpsNUWsXjqoXc26RW, path: /v1/messages, type: invalid_request_error)",
+  "Villarreal vs Sabah FK: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chpcn3yumQzzxAxDXi2Mc, path: /v1/messages, type: invalid_request_error)"
  ]
 }
