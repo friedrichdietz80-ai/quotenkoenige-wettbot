@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-08T19:59+00:00",
+ "letzter_lauf": "2026-12-08T20:04+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,14 +8,6 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 7,
- "fehler": [
-  "Aston Villa vs Paris Saint-Germain: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMum1auzqskJ3P7rbJ, path: /v1/messages, type: invalid_request_error)",
-  "AS Roma vs Sporting CP: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMurDkaa3aW5JQCHje, path: /v1/messages, type: invalid_request_error)",
-  "AEK Athens vs Galatasaray: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMumGHErFjwnDTGFoL, path: /v1/messages, type: invalid_request_error)",
-  "Bayern Munich vs Slavia Prague: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMvxSo5cutRDjPZKuD, path: /v1/messages, type: invalid_request_error)",
-  "Manchester United vs RB Leipzig: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMw781dUvewWaU8Tno, path: /v1/messages, type: invalid_request_error)",
-  "Barcelona vs Manchester City: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMvsV4LaT6mzYj9DDb, path: /v1/messages, type: invalid_request_error)",
-  "Napoli vs Club Brugge: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChprMwjq2LtVsMgFEB1R2, path: /v1/messages, type: invalid_request_error)"
- ]
+ "faellig": 0,
+ "fehler": []
 }
