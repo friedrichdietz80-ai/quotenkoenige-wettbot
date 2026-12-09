@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-09T17:18+00:00",
+ "letzter_lauf": "2026-12-09T17:24+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,7 +10,7 @@
  },
  "faellig": 2,
  "fehler": [
-  "Real Betis vs Como: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrXvRW7dJd8qezPqnvSU, path: /v1/messages, type: invalid_request_error)",
-  "Slovan Bratislava vs Shakhtar Donetsk: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrXvReYMcpDyk6jZNNKG, path: /v1/messages, type: invalid_request_error)"
+  "Slovan Bratislava vs Shakhtar Donetsk: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrYK15aEFgtcp5Tb88id, path: /v1/messages, type: invalid_request_error)",
+  "Real Betis vs Como: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrYK1B2hJoAMkJCyNGJQ, path: /v1/messages, type: invalid_request_error)"
  ]
 }
