@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-09T18:19+00:00",
+ "letzter_lauf": "2026-12-09T18:24+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,6 +10,6 @@
  },
  "faellig": 1,
  "fehler": [
-  "Rayo Vallecano vs Athletic Club: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrcYbutwfUR787pb33sF, path: /v1/messages, type: invalid_request_error)"
+  "Rayo Vallecano vs Athletic Club: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chrcw7dBmf5XnKKLQMCL5, path: /v1/messages, type: invalid_request_error)"
  ]
 }
