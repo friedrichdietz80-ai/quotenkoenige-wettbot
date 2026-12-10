@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-10T23:06+00:00",
+ "letzter_lauf": "2026-12-10T23:11+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,9 +10,9 @@
  },
  "faellig": 4,
  "fehler": [
-  "Charlotte Hornets vs New York Knicks: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChttE24Jqt2rm57cWKsRZ, path: /v1/messages, type: invalid_request_error)",
-  "Washington Wizards vs Indiana Pacers: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChttE2KBQZAsFffDEZNQn, path: /v1/messages, type: invalid_request_error)",
-  "Orlando Magic vs Chicago Bulls: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChttE2MfRXnFM1fiYRVqD, path: /v1/messages, type: invalid_request_error)",
-  "Philadelphia 76ers vs Detroit Pistons: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChttE3KTHg6SaSR9EsEoZ, path: /v1/messages, type: invalid_request_error)"
+  "Charlotte Hornets vs New York Knicks: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chttcb6X7wHGHfVJDK2TD, path: /v1/messages, type: invalid_request_error)",
+  "Orlando Magic vs Chicago Bulls: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chttcb8W8y7dQsJtCz7qM, path: /v1/messages, type: invalid_request_error)",
+  "Washington Wizards vs Indiana Pacers: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chttcbekn9cunb3e3EX1S, path: /v1/messages, type: invalid_request_error)",
+  "Philadelphia 76ers vs Detroit Pistons: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChttccCVnHgKoy5NFib9A, path: /v1/messages, type: invalid_request_error)"
  ]
 }
