@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-11T19:35+00:00",
+ "letzter_lauf": "2026-12-11T20:09+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,8 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvVwDRu8SsjNREuXm6zp\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvYaLtNn9eaV2aCeVnN5\"}"
  },
- "faellig": 3,
- "fehler": [
-  "Udinese vs Frosinone: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVwGdPETLBMZ4mzWoMP, path: /v1/messages, type: authentication_error)",
-  "AJ Auxerre vs Toulouse: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVwGe8Kx3GSRB8SFKkT, path: /v1/messages, type: authentication_error)",
-  "Elche vs Sevilla: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVwGjLDwxDaQjuRDgT2, path: /v1/messages, type: authentication_error)"
- ]
+ "faellig": 0,
+ "fehler": []
 }
