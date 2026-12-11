@@ -1,18 +1,18 @@
 {
- "letzter_lauf": "2026-12-11T19:25+00:00",
+ "letzter_lauf": "2026-12-11T19:30+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
   "anthropic_key_beginnt_mit_sk_ant": true,
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
-  "anthropic": 200
+  "anthropic": 401,
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvVYjUGac4YCBqPLnLVN\"}"
  },
- "faellig": 4,
+ "faellig": 3,
  "fehler": [
-  "Udinese vs Frosinone: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvVAJ1U5p6X27LLUyuCK, path: /v1/messages, type: invalid_request_error)",
-  "AJ Auxerre vs Toulouse: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvVAJ1UBwDC9JFLpxAyq, path: /v1/messages, type: invalid_request_error)",
-  "Hamburg SV vs Schalke 04: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvVAHzyE9E7Mdsmszyiv, path: /v1/messages, type: invalid_request_error)",
-  "Elche vs Sevilla: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvVAKGs9unQ9Be6cBahs, path: /v1/messages, type: invalid_request_error)"
+  "Elche vs Sevilla: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVYo8YfZQ18e1C33vih, path: /v1/messages, type: authentication_error)",
+  "AJ Auxerre vs Toulouse: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVYo9nR6FESxPRYHPtG, path: /v1/messages, type: authentication_error)",
+  "Udinese vs Frosinone: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChvVYoB1iQun138mJ86Pb, path: /v1/messages, type: authentication_error)"
  ]
 }
