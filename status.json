@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-11T18:59+00:00",
+ "letzter_lauf": "2026-12-11T19:04+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -8,10 +8,11 @@
   "discord": 200,
   "anthropic": 200
  },
- "faellig": 3,
+ "faellig": 4,
  "fehler": [
-  "Udinese vs Frosinone: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTDiCc7srBDS6BxMNMM, path: /v1/messages, type: invalid_request_error)",
-  "Hamburg SV vs Schalke 04: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTDiH5NQsjXFVF59BNH, path: /v1/messages, type: invalid_request_error)",
-  "AJ Auxerre vs Toulouse: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTDiJox8qGgUn76MR9t, path: /v1/messages, type: invalid_request_error)"
+  "Udinese vs Frosinone: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTcE9YKZaQfWdw6z8pp, path: /v1/messages, type: invalid_request_error)",
+  "AJ Auxerre vs Toulouse: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTcEKD5yvZVCngNy1pc, path: /v1/messages, type: invalid_request_error)",
+  "Hamburg SV vs Schalke 04: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTcELhCGxBXbAYFu8JB, path: /v1/messages, type: invalid_request_error)",
+  "Elche vs Sevilla: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChvTcFRgiGNULdcqyWruY, path: /v1/messages, type: invalid_request_error)"
  ]
 }
