@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-11T02:00+00:00",
+ "letzter_lauf": "2026-12-11T02:05+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -10,8 +10,8 @@
  },
  "faellig": 3,
  "fehler": [
-  "Los Angeles Lakers vs Utah Jazz: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7WsKgRQtLW4LNxhBuC, path: /v1/messages, type: invalid_request_error)",
-  "Golden State Warriors vs Denver Nuggets: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7WsTcgDZL6XxirYZ4M, path: /v1/messages, type: invalid_request_error)",
-  "Sacramento Kings vs Minnesota Timberwolves: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7WsjEbZUeETXGze3Me, path: /v1/messages, type: invalid_request_error)"
+  "Golden State Warriors vs Denver Nuggets: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7uSHgTK2o1nANCK33a, path: /v1/messages, type: invalid_request_error)",
+  "Sacramento Kings vs Minnesota Timberwolves: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7uSKuqw3fEWcjN9HdV, path: /v1/messages, type: invalid_request_error)",
+  "Los Angeles Lakers vs Utah Jazz: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chu7uSQcnxrkyhN21nhK8, path: /v1/messages, type: invalid_request_error)"
  ]
 }
