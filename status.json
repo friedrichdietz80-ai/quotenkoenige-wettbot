@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-12T15:08+00:00",
+ "letzter_lauf": "2026-12-12T15:13+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chx3NMAYZzpBfdUpW5TU6\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chx3kpXCHbww2fNXKoyZH\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Villarreal vs Rayo Vallecano: AuthenticationError: 401 invalid x-api-key (request_id: req_011Chx3NRt3zq978ho5hkWMQ, path: /v1/messages, type: authentication_error)"
+  "Villarreal vs Rayo Vallecano: AuthenticationError: 401 invalid x-api-key (request_id: req_011Chx3ktWKDHLaqo2eujnGF, path: /v1/messages, type: authentication_error)"
  ]
 }
