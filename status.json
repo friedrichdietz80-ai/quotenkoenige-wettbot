@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-13T21:48+00:00",
+ "letzter_lauf": "2026-12-13T21:54+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzTkG2tJjqBBaUDSG7JL\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzU8rLVqWUuHvVXXy2Hw\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Indiana Pacers vs Detroit Pistons: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzTkVGNJBPVs4PNnEMPf, path: /v1/messages, type: authentication_error)"
+  "Indiana Pacers vs Detroit Pistons: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzU94dB4inR9rpjwEbNC, path: /v1/messages, type: authentication_error)"
  ]
 }
