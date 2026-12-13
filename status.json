@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-12T15:58+00:00",
+ "letzter_lauf": "2026-12-13T05:58+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,8 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chx7EyeFv5tkU2hErinzS\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyDFspFQPMqc23gr1pQy\"}"
  },
- "faellig": 1,
- "fehler": [
-  "Paris Saint-Germain vs Paris FC: AuthenticationError: 401 invalid x-api-key (request_id: req_011Chx7F3vEK2kEDMhXBFS6m, path: /v1/messages, type: authentication_error)"
- ]
+ "faellig": 0,
+ "fehler": []
 }
