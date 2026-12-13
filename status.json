@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-13T21:23+00:00",
+ "letzter_lauf": "2026-12-13T21:28+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzRoX86UnAxRS2SzZPSm\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChzSC5k1LoeqFvJPdKGkW\"}"
  },
- "faellig": 3,
+ "faellig": 1,
  "fehler": [
-  "San Francisco 49ers vs Los Angeles Rams: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzRohNVFGiUrSmgmVS3M, path: /v1/messages, type: authentication_error)",
-  "Indiana Pacers vs Detroit Pistons: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzRohPUU8qpeu6t6LYDV, path: /v1/messages, type: authentication_error)",
-  "Seattle Seahawks vs New York Giants: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzRohPV2TSFZ2VN9ePQg, path: /v1/messages, type: authentication_error)"
+  "Indiana Pacers vs Detroit Pistons: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChzSCDjxpE5YGBeKrX16H, path: /v1/messages, type: authentication_error)"
  ]
 }
