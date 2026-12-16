@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-16T03:27+00:00",
+ "letzter_lauf": "2026-12-16T03:32+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4hAwepJNq8AaHNddap8\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci4hZSW1pjDnTdtVbzj4Z\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Portland Trail Blazers vs Denver Nuggets: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci4hB6SQXDZV6B6VVm3TE, path: /v1/messages, type: authentication_error)"
+  "Portland Trail Blazers vs Denver Nuggets: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci4hZXUR4Kf1zfrhvzHtU, path: /v1/messages, type: authentication_error)"
  ]
 }
