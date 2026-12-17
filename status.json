@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-17T23:30+00:00",
+ "letzter_lauf": "2026-12-17T23:35+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,11 +7,11 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8Akc3TeRsCZZU3fNPx1\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8B95t8SRq1467d99YSq\"}"
  },
  "faellig": 2,
  "fehler": [
-  "Indiana Pacers vs Portland Trail Blazers: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci8AkgEEKHGjWurcMrP1y, path: /v1/messages, type: authentication_error)",
-  "Philadelphia 76ers vs Dallas Mavericks: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci8AkgGDB4MzrcbYoSH5b, path: /v1/messages, type: authentication_error)"
+  "Indiana Pacers vs Portland Trail Blazers: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci8B99KWPX9e5dK7XM4gS, path: /v1/messages, type: authentication_error)",
+  "Philadelphia 76ers vs Dallas Mavericks: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci8B99LWMpTYeZACrs9Hf, path: /v1/messages, type: authentication_error)"
  ]
 }
