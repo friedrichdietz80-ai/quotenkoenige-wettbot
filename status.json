@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-17T02:45+00:00",
+ "letzter_lauf": "2026-12-17T02:50+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,8 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6Xn9dxr3ygTbGUS9yR5\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6YAhWEK95RMfyuCsnfR\"}"
  },
- "faellig": 1,
- "fehler": [
-  "Minnesota Timberwolves vs Los Angeles Lakers: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6XnMT7mtKhWnESLd98o, path: /v1/messages, type: authentication_error)"
- ]
+ "faellig": 0,
+ "fehler": []
 }
