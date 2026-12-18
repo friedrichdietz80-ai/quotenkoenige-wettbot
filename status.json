@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-18T16:39+00:00",
+ "letzter_lauf": "2026-12-18T20:21+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,8 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9XDVVtRePRnNxaki9Af\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9p69cbeNfD4Ms9EmDup\"}"
  },
- "faellig": 1,
- "fehler": [
-  "Frosinone vs Lazio: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9XDddYpwBSiEcec5FL1, path: /v1/messages, type: authentication_error)"
- ]
+ "faellig": 0,
+ "fehler": []
 }
