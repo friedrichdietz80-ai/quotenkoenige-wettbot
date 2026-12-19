@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-19T16:04+00:00",
+ "letzter_lauf": "2026-12-19T16:09+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBNJadZsNmYyUmPAtEiD\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBNh3rXkDtptg5GtPrQS\"}"
  },
  "faellig": 1,
  "fehler": [
-  "AC Milan vs Como: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBNJhJQ9X9AyDxcMEHpr, path: /v1/messages, type: authentication_error)"
+  "AC Milan vs Como: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBNhAc63LcEzg8czmfGX, path: /v1/messages, type: authentication_error)"
  ]
 }
