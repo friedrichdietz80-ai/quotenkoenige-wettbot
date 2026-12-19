@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-19T00:14+00:00",
+ "letzter_lauf": "2026-12-19T00:19+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,18 +7,18 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiA7uqS2GduaaYP5JcSJk\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiA8JZyjuwYYHmYsQMf9o\"}"
  },
  "faellig": 9,
  "fehler": [
-  "Boston Celtics vs Utah Jazz: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vBdD75eWqr5NFWNxE, path: /v1/messages, type: authentication_error)",
-  "Detroit Pistons vs Cleveland Cavaliers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vBig5cdd6eKjw6BmH, path: /v1/messages, type: authentication_error)",
-  "Brooklyn Nets vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vBuLQhqCASB9YtQWh, path: /v1/messages, type: authentication_error)",
-  "Memphis Grizzlies vs Houston Rockets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vCEAwaFtkAMfiWQK9, path: /v1/messages, type: authentication_error)",
-  "Minnesota Timberwolves vs Los Angeles Lakers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vCiTGLpX64bdLhG6o, path: /v1/messages, type: authentication_error)",
-  "Milwaukee Bucks vs Phoenix Suns: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vCiTFD5KzNBvtMpjm, path: /v1/messages, type: authentication_error)",
-  "Miami Heat vs LA Clippers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vCzZQL1Qhjc6AH9ev, path: /v1/messages, type: authentication_error)",
-  "New Orleans Pelicans vs Sacramento Kings: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vD9V9BeRJYPjBbkCU, path: /v1/messages, type: authentication_error)",
-  "San Antonio Spurs vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA7vDDDbxuMuguD5H1d5, path: /v1/messages, type: authentication_error)"
+  "Boston Celtics vs Utah Jazz: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8JhxCy4xpyCY8j9yaW, path: /v1/messages, type: authentication_error)",
+  "Detroit Pistons vs Cleveland Cavaliers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8Jhzwbbe3ovgKEBsT7, path: /v1/messages, type: authentication_error)",
+  "Brooklyn Nets vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8Ji2gQrbktFegA9Zrh, path: /v1/messages, type: authentication_error)",
+  "Milwaukee Bucks vs Phoenix Suns: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8JiZvE4fDnDEPBWx8s, path: /v1/messages, type: authentication_error)",
+  "Memphis Grizzlies vs Houston Rockets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8Jim5Yh5EkDg7Fzx4Y, path: /v1/messages, type: authentication_error)",
+  "Miami Heat vs LA Clippers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8JimaU8SRcupQ8e6D2, path: /v1/messages, type: authentication_error)",
+  "Minnesota Timberwolves vs Los Angeles Lakers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8Jj9Q1dFQEjQSy5Sf8, path: /v1/messages, type: authentication_error)",
+  "New Orleans Pelicans vs Sacramento Kings: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8JjJ5PMPBCipegSKQX, path: /v1/messages, type: authentication_error)",
+  "San Antonio Spurs vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiA8JjaSiZHiYgBYbhJHe, path: /v1/messages, type: authentication_error)"
  ]
 }
