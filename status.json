@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-19T19:20+00:00",
+ "letzter_lauf": "2026-12-19T19:25+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,11 +7,11 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBdGpmYxF9fP5QeknSLf\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBdfKmgwmJFgpyHtXgiX\"}"
  },
  "faellig": 2,
  "fehler": [
-  "AS Roma vs Juventus: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBdGwapyFouYdqEtkSEC, path: /v1/messages, type: authentication_error)",
-  "Barcelona vs Real Sociedad: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBdGwxQf89QgphYy56Qz, path: /v1/messages, type: authentication_error)"
+  "Barcelona vs Real Sociedad: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBdfT7xPYRtxdH4kSVAv, path: /v1/messages, type: authentication_error)",
+  "AS Roma vs Juventus: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBdfT7xGqMq5G7SV6eDH, path: /v1/messages, type: authentication_error)"
  ]
 }
