@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-19T23:04+00:00",
+ "letzter_lauf": "2026-12-19T23:09+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBvL1VYNi3aDfMb3dWvH\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBviVxAmS4nrFUyNiCga\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Atlanta Hawks vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBvL8wX5P8Dj1SLyLudu, path: /v1/messages, type: authentication_error)"
+  "Atlanta Hawks vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBvie3LYnu59psrz8J4h, path: /v1/messages, type: authentication_error)"
  ]
 }
