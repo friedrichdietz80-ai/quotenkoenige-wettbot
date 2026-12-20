@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-20T17:51+00:00",
+ "letzter_lauf": "2026-12-20T17:56+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,18 +7,18 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDQJkNwG55Ci25gZP5MN\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDQhGYmEbYDqrFW5uT5d\"}"
  },
  "faellig": 9,
  "fehler": [
-  "Green Bay Packers vs Miami Dolphins: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJue3ve7aV2zXihkjQ, path: /v1/messages, type: authentication_error)",
-  "Tennessee Titans vs Indianapolis Colts: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJufngfSdHzVMoLBZB, path: /v1/messages, type: authentication_error)",
-  "New York Giants vs Cleveland Browns: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJuoEGcgyvTxdiX4E7, path: /v1/messages, type: authentication_error)",
-  "Pittsburgh Steelers vs Baltimore Ravens: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJvAobvoCTBpzoE15m, path: /v1/messages, type: authentication_error)",
-  "Tampa Bay Buccaneers vs New Orleans Saints: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJvE2RfQBpP9ykPShM, path: /v1/messages, type: authentication_error)",
-  "Washington Commanders vs Atlanta Falcons: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJvFG5Ksfd8xq381me, path: /v1/messages, type: authentication_error)",
-  "Carolina Panthers vs Cincinnati Bengals: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJvZrtdwyjLJQiqjDS, path: /v1/messages, type: authentication_error)",
-  "Houston Texans vs Jacksonville Jaguars: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJviHh7fY49iN3nHSo, path: /v1/messages, type: authentication_error)",
-  "Schalke 04 vs Borussia Mönchengladbach: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQJvtTiJmTnpKjHxJQp, path: /v1/messages, type: authentication_error)"
+  "New York Giants vs Cleveland Browns: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNLGUyRMgYjKqn2nU, path: /v1/messages, type: authentication_error)",
+  "Green Bay Packers vs Miami Dolphins: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNNWNnqTkBDu1CLyu, path: /v1/messages, type: authentication_error)",
+  "Tennessee Titans vs Indianapolis Colts: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNVC1vkTnAsqKKHP8, path: /v1/messages, type: authentication_error)",
+  "Pittsburgh Steelers vs Baltimore Ravens: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNp3Ti4ZiL1toyxQk, path: /v1/messages, type: authentication_error)",
+  "Tampa Bay Buccaneers vs New Orleans Saints: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNvjz2U9RqG9crKSB, path: /v1/messages, type: authentication_error)",
+  "Washington Commanders vs Atlanta Falcons: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhNyxWEMBr33MnDNtk, path: /v1/messages, type: authentication_error)",
+  "Carolina Panthers vs Cincinnati Bengals: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhPBcowMhv4dupapAH, path: /v1/messages, type: authentication_error)",
+  "Houston Texans vs Jacksonville Jaguars: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhPMY5djXAKt48UsAS, path: /v1/messages, type: authentication_error)",
+  "Schalke 04 vs Borussia Mönchengladbach: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDQhPaRXD3VjdNWvY8t1, path: /v1/messages, type: authentication_error)"
  ]
 }
