@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-20T13:50+00:00",
+ "letzter_lauf": "2026-12-20T13:55+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,15 +7,15 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD5tgD9pet8vqkAi1XCd\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD6H9dX82LAxw64GokYB\"}"
  },
  "faellig": 6,
  "fehler": [
-  "Sunderland vs Crystal Palace: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5tno2wFejf32prKPd6, path: /v1/messages, type: authentication_error)",
-  "Brighton & Hove Albion vs Ipswich Town: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5tnpWPVKHTbQ7QaNra, path: /v1/messages, type: authentication_error)",
-  "Nottingham Forest vs Everton: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5tnpWVLnsW3VFUbiAt, path: /v1/messages, type: authentication_error)",
-  "Torino vs Cagliari: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5toLWumZUURAXQ5BfR, path: /v1/messages, type: authentication_error)",
-  "SC Freiburg vs VfB Stuttgart: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5toNWGryLNBneLSs9E, path: /v1/messages, type: authentication_error)",
-  "Venezia vs Monza: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD5toXw8n8ZtCFAhRWcT, path: /v1/messages, type: authentication_error)"
+  "Nottingham Forest vs Everton: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HErnd7wULWzdep9ob, path: /v1/messages, type: authentication_error)",
+  "Sunderland vs Crystal Palace: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HEsnraQRephMLnfnD, path: /v1/messages, type: authentication_error)",
+  "Brighton & Hove Albion vs Ipswich Town: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HEs3rMNEPaEYbvnaX, path: /v1/messages, type: authentication_error)",
+  "Venezia vs Monza: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HFQ31ZfDbZgm3bdvv, path: /v1/messages, type: authentication_error)",
+  "Torino vs Cagliari: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HFR34E9i9HC77F8Qt, path: /v1/messages, type: authentication_error)",
+  "SC Freiburg vs VfB Stuttgart: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiD6HFSWmLm7tzpcg85J2, path: /v1/messages, type: authentication_error)"
  ]
 }
