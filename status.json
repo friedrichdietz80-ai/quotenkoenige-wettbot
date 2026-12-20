@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-20T18:01+00:00",
+ "letzter_lauf": "2026-12-20T18:06+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDR5i8WNXEqY7gHAcEZr\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDRUDkb85UTZN46BMVZQ\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Schalke 04 vs Borussia Mönchengladbach: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDR5uT98xJn5LHZA5ftR, path: /v1/messages, type: authentication_error)"
+  "Schalke 04 vs Borussia Mönchengladbach: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDRULSfu4znRx3ngSZv6, path: /v1/messages, type: authentication_error)"
  ]
 }
