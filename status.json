@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-21T23:27+00:00",
+ "letzter_lauf": "2026-12-21T23:32+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,14 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFjkmDEnJiB7pKPqRGHt\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFk9GTzbzoNZMVRs9Bkf\"}"
  },
- "faellig": 3,
+ "faellig": 5,
  "fehler": [
-  "Charlotte Hornets vs Philadelphia 76ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFjktT3sL2U82tHg1XyQ, path: /v1/messages, type: authentication_error)",
-  "Cleveland Cavaliers vs New York Knicks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFjktXWt4XcwukeXz4vP, path: /v1/messages, type: authentication_error)",
-  "Orlando Magic vs Sacramento Kings: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFjktazcX5xfjkJwmHYm, path: /v1/messages, type: authentication_error)"
+  "Cleveland Cavaliers vs New York Knicks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFk9WdmtuzrKR9cuS21a, path: /v1/messages, type: authentication_error)",
+  "Charlotte Hornets vs Philadelphia 76ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFk9WfGYuJGhaj2c3hNt, path: /v1/messages, type: authentication_error)",
+  "Orlando Magic vs Sacramento Kings: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFk9Wfma9Qv82j5pvftM, path: /v1/messages, type: authentication_error)",
+  "Brooklyn Nets vs Portland Trail Blazers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFk9XJicAtW2cNQAjZTa, path: /v1/messages, type: authentication_error)",
+  "Miami Heat vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFk9XkVxZtpNz6gcz2h1, path: /v1/messages, type: authentication_error)"
  ]
 }
