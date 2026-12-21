@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-21T00:59+00:00",
+ "letzter_lauf": "2026-12-21T01:04+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDxvfefLmE4jn7kjyYLS\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDyKBWcyzkBAvmxeeHve\"}"
  },
- "faellig": 3,
+ "faellig": 1,
  "fehler": [
-  "Minnesota Vikings vs Detroit Lions: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDxvpYC5zgudiUitz9g6, path: /v1/messages, type: authentication_error)",
-  "Milwaukee Bucks vs Golden State Warriors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDxvpXhNv3GoRD2wc3in, path: /v1/messages, type: authentication_error)",
-  "Boston Celtics vs Detroit Pistons: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDxvpj7FVfkLrQNmjnBB, path: /v1/messages, type: authentication_error)"
+  "Minnesota Vikings vs Detroit Lions: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiDyKPF4gR4MCEwFWAjAX, path: /v1/messages, type: authentication_error)"
  ]
 }
