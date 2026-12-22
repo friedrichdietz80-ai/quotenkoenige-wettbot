@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-22T10:54+00:00",
+ "letzter_lauf": "2026-12-22T10:59+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,7 +7,7 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGe73PSXfWwM9K9hrDDd\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGeVXunuS3UtNGrzn159\"}"
  },
  "faellig": 0,
  "fehler": []
