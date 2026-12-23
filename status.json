@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-22T23:38+00:00",
+ "letzter_lauf": "2026-12-23T03:07+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHePCXJs4Bt4DJeqbvSS\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHvM3CXqJ7FocZt3yi4s\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Washington Wizards vs Toronto Raptors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiHePLGPcwXrJstz2FqeW, path: /v1/messages, type: authentication_error)"
+  "Golden State Warriors vs Dallas Mavericks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiHvME3A3gXWtTx28PT9n, path: /v1/messages, type: authentication_error)"
  ]
 }
