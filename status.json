@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-23T22:47+00:00",
+ "letzter_lauf": "2026-12-24T02:18+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,8 +7,11 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKUHRmDUffR4QzEViyR5\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKkPxbdi1A5JGNSXNuqp\"}"
  },
- "faellig": 0,
- "fehler": []
+ "faellig": 2,
+ "fehler": [
+  "Los Angeles Lakers vs Denver Nuggets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKkQ7iZy87LAD2rMzeDS, path: /v1/messages, type: authentication_error)",
+  "Sacramento Kings vs Dallas Mavericks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKkQ7tF712Qa1sybBosk, path: /v1/messages, type: authentication_error)"
+ ]
 }
