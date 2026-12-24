@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-24T02:59+00:00",
+ "letzter_lauf": "2026-12-24T03:04+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKoW7M1gokwXBS75pVWi\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKotZcBSNDFzXyvfxGyx\"}"
  },
- "faellig": 3,
+ "faellig": 1,
  "fehler": [
-  "Los Angeles Lakers vs Denver Nuggets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKoWDJwHm4vQxWVMEgtN, path: /v1/messages, type: authentication_error)",
-  "Sacramento Kings vs Dallas Mavericks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKoWDQdpVq6QJuMfcPTa, path: /v1/messages, type: authentication_error)",
-  "LA Clippers vs Golden State Warriors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKoWDWqwruQ6yxgCGDg5, path: /v1/messages, type: authentication_error)"
+  "LA Clippers vs Golden State Warriors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiKothtWrJZ11LdDcRVjS, path: /v1/messages, type: authentication_error)"
  ]
 }
