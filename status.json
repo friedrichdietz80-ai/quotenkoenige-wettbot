@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-25T16:24+00:00",
+ "letzter_lauf": "2026-12-25T16:29+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNkjs1c51NFreWY5YAMe\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNm8PP5PT9L2TuSyFPFN\"}"
  },
  "faellig": 1,
  "fehler": [
-  "New York Knicks vs San Antonio Spurs: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiNkjzamJym6drAzpwTsk, path: /v1/messages, type: authentication_error)"
+  "New York Knicks vs San Antonio Spurs: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiNm8V2ekU9qXQf4gRyHC, path: /v1/messages, type: authentication_error)"
  ]
 }
