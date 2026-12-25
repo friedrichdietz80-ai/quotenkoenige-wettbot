@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-25T21:50+00:00",
+ "letzter_lauf": "2026-12-25T21:55+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPBawWdX79kdZRjKMX8A\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPByNAZghjmLH93DoA8C\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Los Angeles Lakers vs Philadelphia 76ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiPBb28T7Xgr1Yo67VzZP, path: /v1/messages, type: authentication_error)"
+  "Los Angeles Lakers vs Philadelphia 76ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiPByTgT7en2ToLBEESEj, path: /v1/messages, type: authentication_error)"
  ]
 }
