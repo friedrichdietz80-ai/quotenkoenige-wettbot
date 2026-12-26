@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-26T23:02+00:00",
+ "letzter_lauf": "2026-12-26T23:07+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRAuBSRkrpFukoSxgFDB\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRBHh2H7D9dHu9ZP3BuY\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Orlando Magic vs Toronto Raptors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiRAuMDJR244ipqNwwFtd, path: /v1/messages, type: authentication_error)"
+  "Orlando Magic vs Toronto Raptors: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiRBHtnCrKXQvHdsgr8Uk, path: /v1/messages, type: authentication_error)"
  ]
 }
