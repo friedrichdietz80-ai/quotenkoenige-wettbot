@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-26T19:11+00:00",
+ "letzter_lauf": "2026-12-26T19:17+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQsHuzJ1jdCZAtdgU5fE\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQsgWbkvSUVXRSin2b5M\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Newcastle United vs Manchester City: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQsJ9h3bXhDtJNHqoicv, path: /v1/messages, type: authentication_error)"
+  "Newcastle United vs Manchester City: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQsgfoAAPMkE69jnVRzp, path: /v1/messages, type: authentication_error)"
  ]
 }
