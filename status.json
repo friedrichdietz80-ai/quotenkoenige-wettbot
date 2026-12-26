@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-26T14:38+00:00",
+ "letzter_lauf": "2026-12-26T14:43+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,13 +7,13 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQWRAtjD7ABk9Sa8tbfx\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQWombAizp2xHLPeNXUm\"}"
  },
  "faellig": 4,
  "fehler": [
-  "Fulham vs Brighton & Hove Albion: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWRJuBrxoA3pn9iDHN5, path: /v1/messages, type: authentication_error)",
-  "Ipswich Town vs Brentford: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWRK57ZKorArGE2eQaJ, path: /v1/messages, type: authentication_error)",
-  "Tottenham Hotspur vs AFC Bournemouth: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWRKg4wCtK2DgJKGUYr, path: /v1/messages, type: authentication_error)",
-  "Everton vs Sunderland: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWRR13nZjagoGRr6A6F, path: /v1/messages, type: authentication_error)"
+  "Everton vs Sunderland: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWoqzpaUeRsZSXb5FPb, path: /v1/messages, type: authentication_error)",
+  "Fulham vs Brighton & Hove Albion: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWor8Wrwy1TQ6uUcuSH, path: /v1/messages, type: authentication_error)",
+  "Ipswich Town vs Brentford: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWorAFEittYvvmWoTTj, path: /v1/messages, type: authentication_error)",
+  "Tottenham Hotspur vs AFC Bournemouth: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQWorZYx67RP8pv9b2EN, path: /v1/messages, type: authentication_error)"
  ]
 }
