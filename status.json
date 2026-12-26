@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-26T19:32+00:00",
+ "letzter_lauf": "2026-12-26T19:37+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,11 +7,11 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQtr4s6W14SzPBJLxtBy\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQuEcUVRwdzSi7h6pM4z\"}"
  },
  "faellig": 2,
  "fehler": [
-  "Newcastle United vs Manchester City: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQtrEnQPQmgnD4SnRT5s, path: /v1/messages, type: authentication_error)",
-  "Atlanta Hawks vs Charlotte Hornets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQtrEp98Hd2Z6DbBXPEL, path: /v1/messages, type: authentication_error)"
+  "Newcastle United vs Manchester City: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuEpEuaEc1cBf1MzWt2, path: /v1/messages, type: authentication_error)",
+  "Atlanta Hawks vs Charlotte Hornets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuEpHeY4PA9T5TB4vvU, path: /v1/messages, type: authentication_error)"
  ]
 }
