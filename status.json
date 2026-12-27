@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-27T02:48+00:00",
+ "letzter_lauf": "2026-12-27T02:53+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRU5rr2JN1KZcL2LVh3i\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRUUM5kjLJ3NrmtkySJG\"}"
  },
  "faellig": 1,
  "fehler": [
-  "LA Clippers vs Memphis Grizzlies: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiRU5yRf43qrUJmBUC7fk, path: /v1/messages, type: authentication_error)"
+  "LA Clippers vs Memphis Grizzlies: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiRUUVqMgc8z9iuJWa1a4, path: /v1/messages, type: authentication_error)"
  ]
 }
