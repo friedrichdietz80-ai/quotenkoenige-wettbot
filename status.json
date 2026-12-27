@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-27T21:02+00:00",
+ "letzter_lauf": "2026-12-27T21:07+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,11 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSuZ6m6WNpmSjHwtwMVp\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSuwdZNCR2xPhVFn7Mhx\"}"
  },
- "faellig": 2,
+ "faellig": 1,
  "fehler": [
-  "Las Vegas Raiders vs Tennessee Titans: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSuZFqnytTyE7uNt5h47, path: /v1/messages, type: authentication_error)",
-  "Kansas City Chiefs vs San Francisco 49ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSuZG6BneeF16Ucaoy9B, path: /v1/messages, type: authentication_error)"
+  "Kansas City Chiefs vs San Francisco 49ers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSuwpsGg1HSYZ5MDuxio, path: /v1/messages, type: authentication_error)"
  ]
 }
