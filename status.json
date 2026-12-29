@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-29T23:28+00:00",
+ "letzter_lauf": "2026-12-29T23:33+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,12 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWtGAF7qDC4hZLipBiGA\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWtei8dvyxguygEggo5s\"}"
  },
  "faellig": 3,
  "fehler": [
-  "Atlanta Hawks vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWtGKq6BXLksyHakEAaD, path: /v1/messages, type: authentication_error)",
-  "Charlotte Hornets vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWtGL3EDomyWKR32n8Kh, path: /v1/messages, type: authentication_error)",
-  "Indiana Pacers vs LA Clippers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWtGLEPe3oksLg9LET7g, path: /v1/messages, type: authentication_error)"
+  "Atlanta Hawks vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWteuR2nz7EUm9Mc29MR, path: /v1/messages, type: authentication_error)",
+  "Indiana Pacers vs LA Clippers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWteuSmwTikd5pqjoKR6, path: /v1/messages, type: authentication_error)",
+  "Charlotte Hornets vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWteusZrr8m5g4Ufs3f9, path: /v1/messages, type: authentication_error)"
  ]
 }
