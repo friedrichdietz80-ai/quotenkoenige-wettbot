@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-30T18:47+00:00",
+ "letzter_lauf": "2026-12-30T18:52+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,14 +7,14 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYQfgShpjUwgpJNSxPUu\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYR4DDzmSMNG1axr83Kq\"}"
  },
  "faellig": 5,
  "fehler": [
-  "Coventry City vs Brentford: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYQfotvMAPVoeJazn3yF, path: /v1/messages, type: authentication_error)",
-  "Crystal Palace vs AFC Bournemouth: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYQfp1P192oT4gFXJtZU, path: /v1/messages, type: authentication_error)",
-  "Fulham vs Arsenal: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYQfp4MWzFnwgsNKhDe6, path: /v1/messages, type: authentication_error)",
-  "Newcastle United vs Nottingham Forest: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYQfpUeRYzQ6uBgVjPS1, path: /v1/messages, type: authentication_error)",
-  "Manchester United vs Sunderland: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYQfq6MyFz3zVSz1CuqN, path: /v1/messages, type: authentication_error)"
+  "Coventry City vs Brentford: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYR4KZjPDDwMSAkWTvqY, path: /v1/messages, type: authentication_error)",
+  "Fulham vs Arsenal: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYR4KcDojdKH5uc3jNxA, path: /v1/messages, type: authentication_error)",
+  "Crystal Palace vs AFC Bournemouth: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYR4Kbj93w5nL7mPg5pT, path: /v1/messages, type: authentication_error)",
+  "Newcastle United vs Nottingham Forest: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYR4LACyjC8dtbh8VXNN, path: /v1/messages, type: authentication_error)",
+  "Manchester United vs Sunderland: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYR4LMcw14km1R3fHkL6, path: /v1/messages, type: authentication_error)"
  ]
 }
