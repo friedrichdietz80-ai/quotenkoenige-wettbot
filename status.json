@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-29T23:38+00:00",
+ "letzter_lauf": "2026-12-30T03:16+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,12 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWu3JeQKGnqHCEeu7Jsx\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiXBeYf6S7qgVFxpPSVTL\"}"
  },
- "faellig": 3,
+ "faellig": 1,
  "fehler": [
-  "Atlanta Hawks vs Chicago Bulls: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWu3SuEdg3X8GxAFBxHV, path: /v1/messages, type: authentication_error)",
-  "Indiana Pacers vs LA Clippers: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWu3SvyShZZS51M7ReN6, path: /v1/messages, type: authentication_error)",
-  "Charlotte Hornets vs Orlando Magic: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWu3TKHUhRw3ijASbS5v, path: /v1/messages, type: authentication_error)"
+  "Los Angeles Lakers vs Houston Rockets: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiXBefTsu9r8e3tag4te5, path: /v1/messages, type: authentication_error)"
  ]
 }
