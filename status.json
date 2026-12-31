@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2026-12-31T00:00+00:00",
+ "letzter_lauf": "2026-12-31T00:05+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,11 +7,11 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYpVrAcRDavd1f2WNcS4\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYptPRRpDDYYhCfvj348\"}"
  },
  "faellig": 2,
  "fehler": [
-  "Toronto Raptors vs Washington Wizards: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYpVzcryWJYAjv7q4CtZ, path: /v1/messages, type: authentication_error)",
-  "Chicago Bulls vs Boston Celtics: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYpW12ut8d4sNrUmSq8H, path: /v1/messages, type: authentication_error)"
+  "Chicago Bulls vs Boston Celtics: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYptmdfFXn4Z1QLD6G6P, path: /v1/messages, type: authentication_error)",
+  "Toronto Raptors vs Washington Wizards: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiYptn5hBAW2zPo724Kr9, path: /v1/messages, type: authentication_error)"
  ]
 }
