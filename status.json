@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2027-01-01T01:46+00:00",
+ "letzter_lauf": "2027-01-01T01:51+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiarQCdjzs5WzZ3vAFu12\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiarnhgrQ8r4DFwDjQUsW\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Phoenix Suns vs New York Knicks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiarQMdUmwMgPRm2UHWMe, path: /v1/messages, type: authentication_error)"
+  "Phoenix Suns vs New York Knicks: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiarnqiJEVEx3bniGjAwU, path: /v1/messages, type: authentication_error)"
  ]
 }
