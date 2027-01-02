@@ -1,5 +1,5 @@
 {
- "letzter_lauf": "2027-01-02T10:59+00:00",
+ "letzter_lauf": "2027-01-02T11:04+00:00",
  "schluessel": {
   "discord_token_laenge": 72,
   "anthropic_key_laenge": 106,
@@ -7,10 +7,10 @@
   "leerzeichen_oder_anfuehrungszeichen": false,
   "discord": 200,
   "anthropic": 401,
-  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidUQHyuwtxdRPD7WMEr4\"}"
+  "anthropic_fehler": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidUnsJjuQkSHLTEV1mij\"}"
  },
  "faellig": 1,
  "fehler": [
-  "Cagliari vs Genoa: AuthenticationError: 401 invalid x-api-key (request_id: req_011CidUQTY8ftx3Nt5b3bGEt, path: /v1/messages, type: authentication_error)"
+  "Cagliari vs Genoa: AuthenticationError: 401 invalid x-api-key (request_id: req_011CidUo3uUDDH56AyLmir9n, path: /v1/messages, type: authentication_error)"
  ]
 }
